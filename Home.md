@@ -4,6 +4,6 @@
 
 #### Ressources :
 
-[[Explication mst_ship.xml|/Ressources/mst_ship.xml]]  
-[[Explication mst_shipupgrade.xml|/Ressources/mst_shipupgrade.xml]]  
-[[Liste ID Kanmusu|/Ressources/ID Kanmusu]]  
+[[Explication mst_ship.xml|mst_ship.xml]]  
+[[Explication mst_shipupgrade.xml|mst_shipupgrade.xml]]  
+[[Liste ID Kanmusu|ID Kanmusu]]  
