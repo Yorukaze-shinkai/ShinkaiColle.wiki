@@ -1,4 +1,4 @@
-[Retour à la page d'accueil](/home)
+[[Retour à la page d'accueil|Home]]
 
 ## Contents  
 
