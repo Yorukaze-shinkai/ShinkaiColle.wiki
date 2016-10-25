@@ -3,9 +3,9 @@
 ### Database :  
 
 * [[Kanmusu Database|ID Kanmusu]]  
-↑ Unfinished  
+↑ Unfinished (CL added)  
 * [[Equipment Database|ID Equip]]  
-↑ Unfinished  
+↑ Unfinished (Up to ID 50)  
 * [[Equipement Class Database|Equipement Class]]  
 
 ### Ressources :  
