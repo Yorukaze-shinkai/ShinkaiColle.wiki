@@ -4,7 +4,7 @@
 
 [**_Destroyers_**](#destroyers)  
 
-[**Kanmusu**](#kanmusu)  
+**Kanmusu**  
 
 [Ayanami-Class <1>](#ayanami-class)  
 [Akatsuki-Class <5>](#akatsuki-class)  
@@ -20,10 +20,27 @@
 [Akizuki-Class <54>](#akizuki-class)  
 [Maestrale-Class <61>](#maestrale-class)
 
-[**Abyssal**](#abyssal)  
+**Abyssal**  
   
-[*Common Type*](#common-type)  
-[*Hime Type*](#hime-type)  
+[*Common Type*](#common-type-dd)  
+[*Hime Type*](#hime-type-dd)  
+  
+[**_Light Cruisers_**](#light-cruisers)  
+
+**Kanmusu**  
+
+[Kuma-Class <4>](#kuma-class)  
+[Sendai-Class <16>](#sendai-class)  
+[Nagara-Class <20>](#nagara-class)  
+[Tenryuu-Class <21>](#tenryuu-class)  
+[Yuubari-Class <34>](#yuubari-class)  
+[Agano-Class <41>](#agano-class)  
+[Ooyodo-Class <52>](#ooyodo-class)  
+
+**Abyssal**  
+
+[*Common Type*](#common-type-cl)  
+[*Hime Type*](#hime-type-cl) 
   
 Notes :  
 - The italic numbers in the Princesses names doesn't appear In-Game, it's to distinguish their phases (and stats).
@@ -205,7 +222,7 @@ Notes :
 ### Abyssal
 [↑](#contents)
 
-##### Common Type
+##### Common Type DD
 
 | ID | Elite | Flagship | Abyssal | Type |
 | :--------: | :--------: | :--------: | :--------: | :--------: |
@@ -219,7 +236,7 @@ Notes :
 | 578 | 624 | / | Ni-Class Late Model  | DD |
 [↑](#contents)
 
-##### Hime Type
+##### Hime Type DD
 
 | ID | Abyssal | Type |
 | :--------: | :--------: | :--------: |
@@ -228,4 +245,102 @@ Notes :
 | 628 | Air Defense Princess  | DD |
 | 629 | Air Defense Princess *II*  | DD |
 | 630 | Air Defense Princess *III*  | DD |
+[↑](#contents)
+
+## Light Cruisers
+[↑](#contents)  
+  
+##### Kuma-Class  
+*ID <4>*
+
+| ID | Kai | Ni/Zwei | Kanmusu | Type | N° |
+| :--------: | :--------: | :--------: | :--------: | :--------: | :--------: |  
+| 99 | 215 | / | Kuma   | CL | 1 |  
+| 100 | 216 | / | Tama   | CL | 2 |  
+| 25 | 58 | / | Kitakami   | CL/CLT | 3 |  
+| 24 | 57 | / | Ooi   | CL/CLT | 4 |  
+| 101 | 217 | / | Kiso   | CL/CLT | 5 |  
+[↑](#contents)  
+
+##### Sendai-Class  
+*ID <16>*
+
+| ID | Kai | Ni/Zwei | Kanmusu | Type | N° |
+| :--------: | :--------: | :--------: | :--------: | :--------: | :--------: |
+| 54 | 222 | 158 | Sendai   | CL | 1 |
+| 55 | 223 | 159 | Jintsuu   | CL | 2 |  
+| 56 | 224 | 160 | Naka   | CL | 3 |  
+[↑](#contents)
+  
+##### Nagara-Class  
+*ID <20>*
+
+| ID | Kai | Ni/Zwei | Kanmusu | Type | N° |
+| :--------: | :--------: | :--------: | :--------: | :--------: | :--------: |
+| 21 | 218 | / | Nagara   | CL | 1 |
+| 22 | 219 | 141 | Isuzu   | CL | 2 |  
+| 53 | 221 | / | Natori   | CL | 3 |  
+| 23 | 220 | / | Yura   | CL | 4 |
+| 113 | 289 | / | Kinu   | CL | 5 |  
+| 114 | 290 | 200 | Abukuma   | CL | 6 |  
+[↑](#contents)
+  
+##### Tenryuu-Class  
+*ID <21>*
+
+| ID | Kai | Ni/Zwei | Kanmusu | Type | N° |
+| :--------: | :--------: | :--------: | :--------: | :--------: | :--------: |
+| 51 | 213 | / | Tenryuu   | CL | 1 |
+| 52 | 214 | / | Tatsuta   | CL | 2 |
+[↑](#contents)
+
+##### Yuubari-Class  
+*ID <34>*
+
+| ID | Kai | Ni/Zwei | Kanmusu | Type | N° |
+| :--------: | :--------: | :--------: | :--------: | :--------: | :--------: |
+| 115 | 293 | / | Yuubari   | CL | 1 |
+[↑](#contents)
+
+##### Agano-Class  
+*ID <41>*
+
+| ID | Kai | Ni/Zwei | Kanmusu | Type | N° |
+| :--------: | :--------: | :--------: | :--------: | :--------: | :--------: |
+| 137 | 305 | / | Agano   | CL | 1 |
+| 138 | 306 | / | Noshiro   | CL | 2 |
+| 139 | 307 | / | Yahagi   | CL | 3 |
+| 140 | 314 | / | Sakawa   | CL | 4 |
+[↑](#contents)
+
+##### Ooyodo-Class  
+*ID <52>*
+
+| ID | Kai | Ni/Zwei | Kanmusu | Type | N° |
+| :--------: | :--------: | :--------: | :--------: | :--------: | :--------: |
+| 183 | 321 | / | Ooyodo   | CL | 1 |
+[↑](#contents)
+
+### Abyssal
+[↑](#contents)
+
+##### Common Type CL
+
+| ID | Elite | Flagship | Abyssal | Type |
+| :--------: | :--------: | :--------: | :--------: | :--------: |
+| 505 | 518 | 554 | Ho-Class   | CL |
+| 506 | 519 | 555 | He-Class   | CL |
+| 507 | 520 | / | To-Class   | CL |
+| 591 | 592 | / | Tsu-Class   | CL |
+[↑](#contents)
+
+##### Hime Type CL
+
+| ID | Abyssal | Type |
+| :--------: | :--------: | :--------: |
+| 601 | Light Cruiser Demon  | CL |
+| 602 | Light Cruiser Demon *II*  | CL |
+| 641 | Light Cruiser Princess  | CL |
+| 642 | Light Cruiser Princess *II*  | CL |
+| 643 | Light Cruiser Princess *III*  | CL |
 [↑](#contents)
