@@ -3,8 +3,9 @@
 ### Database :  
 
 * [[Kanmusu Database|ID Kanmusu]]  
+↑ Unfinished  
 * [[Equipment Database|ID Equip]]  
-↑ Doesn't make any sense
+↑ Unfinished  
 * [[Equipement Class Database|Equipement Class]]  
 
 ### Ressources :  
