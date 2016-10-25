@@ -2,6 +2,10 @@
 --- 
 _**Information for mst_ship.xml :**_   
 
+	<Id>x</Id>							= The ID used in other files
+	<Sortno>x</Sortno>					= Must be the same as the ID (For adding abyssals)
+	<Bookno>x</Bookno>					= Self-explaining, leave to 0 for abyssals
+	<Name>x</Name>						= As in, the name of the ship
 	<Yomi>X</Yomi>						= Ship Intern ID, to avoid duplicate in a fleet    
 	<Stype>X</Stype>					= Ship Type  
 	<Ctype>X</Ctype>					= Ship Class (Ex: Fubuki Class)  
