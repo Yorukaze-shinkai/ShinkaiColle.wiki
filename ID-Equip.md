@@ -7,6 +7,8 @@
 [Primary equipment <1>](#primary-equipment)  
 [Secondary equipment <2>](#secondary-equipment)  
 [Torpedo <3>](#torpedo)  
+[Carrier-Based Aircraft <5>](#carrier-based-aircraft)  
+
 
 [**Abyssal**](#abyssal)  
 
@@ -36,6 +38,7 @@ Notes :
 | 12 | 15.5 cm Triple Secondary Gun Mount | 1 | 1 | 4 | 4 |  
 ||Definitly a Secondary weapon...||||
 | 12 | 15.5 cm Triple Secondary Gun Mount | 1 | 1 | 4 | 4 |  
+[↑](#contents)
 
 ##### Secondary Equipment  
 ######*ID <2>*
@@ -46,6 +49,7 @@ Notes :
 ||Yeah, I know... but, Class 1...||||
 | 14 | 61 cm Quadruple Torpedo Mount | 2 | 3 | 5 | 5 |  
 | 15 | 61 cm Quadruple (Oxygen) Torpedo Mount | 2 | 3 | 5 | 5 |  
+[↑](#contents)
 
 ##### Torpedo  
 ######*ID <3>*
@@ -63,10 +67,14 @@ Notes :
 | 22 | Reppuu | 3 | 5 | 6 | 6 |  
 | 23 | Type 99 Dive Bomber | 3 | 5 | 7 | 7 |  
 | 24 | Suisei | 3 | 5 | 6 | 6 |  
+[↑](#contents)
 
 ##### Carrier-Based Aircraft  
 ######*ID <5>*
 ---
+| ID | Name | Class 1 | Class 2 | Class 3 | Class 4 |  
+| :--------: | :--------: | :--------: | :--------: | :--------: | :--------: |
 | 25 | Type 0 Reconnaissance Seaplane | 5 | 7 | 10 | 10 |  
 | 26 | Zuiun | 5 | 7 | 11 | 10 |  
 | 27 | Type 13 Air Radar | 5 | 8 | 12 | 11 |  
+[↑](#contents)
