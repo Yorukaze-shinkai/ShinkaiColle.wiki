@@ -21,8 +21,8 @@ Notes :
 * ~~For the sake of ordering, the list will be classed with the Class 2 ID as master class (Makes more sense than Class 1)~~.
 * Finally, I'm gonna order it the way it was in the game. Much simpler.
 * And, oddly enough, the items in-game are referenced as their 3rd class. See below for example.  
-![Extension Armor? R Y SURE?](http://i.imgur.com/rnuVmas.jpg)
-Extension Armor? R Y SURE ABOUT THAT?  
+![Extension Armor? R U SURE?](http://i.imgur.com/rnuVmas.jpg)
+Extension Armor? R U SURE ABOUT THAT?  
 
 ---  
 
