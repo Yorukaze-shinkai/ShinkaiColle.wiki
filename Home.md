@@ -1,9 +1,14 @@
 ## Bienvenue sur le wiki du projet du mod "Shinkai-Colle" pour Kancolle Kai Vita.  
   
-#### Database :
+### Database :  
 
-#### Ressources :
+* [[Kanmusu Database|ID Kanmusu]]  
+* [[Equipment Database|ID Equip]]  
+↑ Doesn't make any sense
+* [[Equipement Class Database|Equipement Class]]  
 
-[[Explication mst_ship.xml|mst_ship.xml]]  
-[[Explication mst_shipupgrade.xml|mst_shipupgrade.xml]]  
-[[Liste ID Kanmusu|ID Kanmusu]]  
+### Ressources :  
+
+* [[Mst_ship.xml|mst_ship.xml]]  
+* [[Mst_shipupgrade.xml|mst_shipupgrade.xml]]  
+* [[Mst_equip_ship.xml|mst_equip_ship.xml]]  
