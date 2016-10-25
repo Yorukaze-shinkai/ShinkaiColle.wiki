@@ -4,52 +4,69 @@
 
 [**Kanmusu**](#kanmusu)  
 
-[Primary equipment <1>](#primary-equipment)  
-[Secondary equipment <2>](#secondary-equipment)  
-[Torpedo <3>](#torpedo)  
-[Carrier-Based Aircraft <5>](#carrier-based-aircraft)  
-[Reconnaissance <7>](#reconnaissance)  
-[Radar <8>](#radar)  
+[Main Guns](#main-guns)  
+[Secondary Guns](#secondary-guns)  
+[Anti-Air Guns](#anti-air-guns)  
+[Torpedoes](#torpedoes)  
+[Aircraft](#aircraft)  
+[Seaplane](#seaplane)  
+[Radar](#radar)  
+[Others](#others)  
 
 
 [**Abyssal**](#abyssal)  
 
 Notes :  
 * Please refer to the [[Equipement Class Database|Equipement Class]] to see the additional classes of each equipment.
-* For the sake of ordering, the list will be classed with the Class 2 ID as master class (Makes more sense than Class 1).
+* ~~For the sake of ordering, the list will be classed with the Class 2 ID as master class (Makes more sense than Class 1)~~.
+* Finally, I'm gonna order it the way it was in the game. Much simpler.
+* And, oddly enough, the items in-game are referenced as their 3rd class. See below for example.  
+![Extension Armor? R Y SURE?](http://i.imgur.com/rnuVmas.jpg)
+Extension Armor? R Y SURE ABOUT THAT?  
+
+---  
 
 ### Kanmusu
 [↑](#contents)
 
-##### Primary Equipment  
-######*ID <1>*
+##### Main Guns  
 ---
 | ID | Name | Class 1 | Class 2 | Class 3 | Class 4 |  
 | :--------: | :--------: | :--------: | :--------: | :--------: | :--------: |
-| 1 | 12 cm Single Gun Mount | 1 | 1 | 1 | 1 |  
-| 2 | 12,7 cm Single Gun Mount | 1 | 1 | 1 | 1 |  
-| 3 | 10 cm Twin High-angle Gun Mount | 1 | 1 | 1 | 16 |  
-| 4 | 14 cm Single Gun Mount | 1 | 1 | 2 | 2 |  
-| 5 | 15.5 cm Triple Gun Mount | 1 | 1 | 2 | 2 |  
-| 6 | 20.3 cm Twin Gun Mount | 1 | 1 | 2 | 2 |  
-| 7 | 35.6 cm Twin Gun Mount | 1 | 1 | 3 | 3 |  
-| 8 | 41 cm Twin Gun Mount | 1 | 1 | 3 | 3 |  
-| 9 | 46 cm Triple Gun Mount | 1 | 1 | 3 | 3 |  
+| 1 | 12cm Single Gun Mount | 1 | 1 | 1 | 1 |  
+| 2 | 12,7cm Single Gun Mount | 1 | 1 | 1 | 1 |  
+| 4 | 14cm Single Gun Mount | 1 | 1 | 2 | 2 |  
+| 5 | 15.5cm Triple Gun Mount | 1 | 1 | 2 | 2 |  
+| 6 | 20.3cm Twin Gun Mount | 1 | 1 | 2 | 2 |  
+| 7 | 35.6cm Twin Gun Mount | 1 | 1 | 3 | 3 |  
+| 8 | 41cm Twin Gun Mount | 1 | 1 | 3 | 3 |  
+| 9 | 46cm Triple Gun Mount | 1 | 1 | 3 | 3 |  
+| 50 | 20.3cm (No.3) Twin Gun Mount | 1 | 1 | 2 | 2 |  
 [↑](#contents)
 
-##### Secondary Equipment  
-######*ID <2>*
+##### Secondary Guns  
 ---
 | ID | Name | Class 1 | Class 2 | Class 3 | Class 4 |  
 | :--------: | :--------: | :--------: | :--------: | :--------: | :--------: |
-| 10 | 12.7 cm Twin High-angle Gun Mount | 1 | 2 | 4 | 16 |  
-| 11 | 15.2 cm Single Gun Mount | 1 | 2 | 4 | 4 |  
-| 12 | 15.5 cm Triple Secondary Gun Mount | 1 | 1 | 4 | 4 |  
-||↑ Yep, this one is odd. ↑||||
+| 11 | 15.2cm Single Gun Mount | 1 | 2 | 4 | 4 |  
+| 12 | 15.5cm Triple Secondary Gun Mount | 1 | 1 | 4 | 4 |  
 [↑](#contents)
 
-##### Torpedo  
-######*ID <3>*
+##### Anti-Air Guns  
+---
+| ID | Name | Class 1 | Class 2 | Class 3 | Class 4 |  
+| :--------: | :--------: | :--------: | :--------: | :--------: | :--------: |
+| 3 | 10cm Twin High-angle Gun Mount | 1 | 1 | 1 | 16 |  
+| 10 | 12.7cm Twin High-angle Gun Mount | 1 | 2 | 4 | 16 |  
+| 37 | 7.7mm Machine Gun | 4 | 6 | 21 | 15 |  
+| 38 | 12.7mm Single Machine Gun Mount | 4 | 6 | 21 | 15 |  
+| 39 | 25mm Twin Autocannon Mount | 4 | 6 | 21 | 15 |  
+| 40 | 25mm Triple Autocannon Mount | 4 | 6 | 21 | 15 |  
+| 48 | 12.7cm Single High-angle Gun Mount | 1 | 1 | 1 | 16 |  
+| 49 | 25mm Single Autocannon Mount | 4 | 6 | 21 | 15 |  
+[↑](#contents)
+
+##### Torpedoes  
 ---
 | ID | Name | Class 1 | Class 2 | Class 3 | Class 4 |  
 | :--------: | :--------: | :--------: | :--------: | :--------: | :--------: |
@@ -58,8 +75,7 @@ Notes :
 | 15 | 61 cm Quadruple (Oxygen) Torpedo Mount | 2 | 3 | 5 | 5 |  
 [↑](#contents)
 
-##### Carrier-Based Aircraft  
-######*ID <5>*
+##### Aircraft  
 ---
 | ID | Name | Class 1 | Class 2 | Class 3 | Class 4 |  
 | :--------: | :--------: | :--------: | :--------: | :--------: | :--------: |
@@ -74,8 +90,7 @@ Notes :
 | 24 | Suisei | 3 | 5 | 6 | 6 |  
 [↑](#contents)
 
-##### Reconnaissance
-######*ID <7>*
+##### Seaplane
 ---
 | ID | Name | Class 1 | Class 2 | Class 3 | Class 4 |  
 | :--------: | :--------: | :--------: | :--------: | :--------: | :--------: |
@@ -85,9 +100,30 @@ Notes :
 
 
 ##### Radar
-######*ID <8>*
 ---
 | ID | Name | Class 1 | Class 2 | Class 3 | Class 4 |  
 | :--------: | :--------: | :--------: | :--------: | :--------: | :--------: |
 | 27 | Type 13 Air Radar | 5 | 8 | 12 | 11 |  
+| 28 | Type 22 Surface Radar | 5 | 8 | 12 | 11 |  
+| 29 | Type 33 Surface Radar | 5 | 8 | 12 | 11 |  
+| 30 | Type 21 Air Radar | 5 | 8 | 13 | 11 |  
+| 31 | Type 32 Surface Radar | 5 | 8 | 12 | 11 |  
+| 32 | Type 14 Air Radar | 5 | 8 | 12 | 11 |  
+[↑](#contents)
+
+##### Others
+---
+| ID | Name | Class 1 | Class 2 | Class 3 | Class 4 |  
+| :--------: | :--------: | :--------: | :--------: | :--------: | :--------: |
+| 33 | Improved Kanhon Type Turbine | 6 | 31 | 17 | 19 |  
+| 34 | Enhanced Kanhon Type Boiler | 6 | 31 | 17 | 19 |  
+| 35 | Type 3 Shell "Sanshiki" | 4 | 28 | 18 | 12 |  
+| 36 | Type 91 Armor Piercing Shell "AP Shell" | 4 | 25 | 19 | 13 |  
+| 41 | Kouhyouteki | 2 | 4 | 22 | 5 |  
+| 42 | Emergency Repair Personnel | 6 | 30 | 23 | 14 |  
+| 43 | Emergency Repair Goddess | 6 | 30 | 23 | 14 |  
+| 44 | Type 94 Depth Charge Projector | 7 | 32 | 15 | 17 |  
+| 45 | Type 3 Depth Charge Projector | 7 | 32 | 15 | 17 |  
+| 46 | Type 93 Passive Sonar | 7 | 10 | 14 | 18 |  
+| 47 | Type 3 Active Sonar | 7 | 10 | 14 | 18 |  
 [↑](#contents)
