@@ -17,7 +17,7 @@ Re-Class :
       
     	<Equip_type>1,2,3,4,5,6,7,10,12,13,14,15,17,20,21,22,23,27,29,34,36,39,40,42,43</Equip_type>   
     </mst_equip_ship>
-    #In addition to standard BBV equipment, she can also use torpedoes, Kouhyouteki for opening torpedoes (Stupid Abyssal equivalent doesn't work player-side, and Recon equipment (Don't ask, her planes is counted as Recon and not as Aircraft...) 
+    #In addition to standard BBV equipment, she can also use torpedoes and Kouhyouteki for opening torpedoes (Stupid Abyssal equivalent doesn't work player-side).  
 
 #### *Utility :*  
 - Customise the equipment of some special ships, like Abukuma Kai Ni who can use Kouhyouteki as a CL.
