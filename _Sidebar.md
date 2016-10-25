@@ -4,7 +4,7 @@
 
 * [[Kanmusu Database|ID Kanmusu]]  
 * [[Equipment Database|ID Equip]]  
-* [[Equipement Class Database|Equip Class]]  
+* [[Equipement Class Database|Equipement Class]]  
 
 ### Ressources :  
 
