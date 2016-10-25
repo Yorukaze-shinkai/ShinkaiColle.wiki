@@ -14,7 +14,7 @@ _**Information for mst_ship.xml :**_
 	<taik>X,Y</taik>					= Initial Life Points, max  
 	<Souk>X,Y</Souk>					= Initial Armor, max  
 	<Kaih>X,Y</Kaih>					= Initial Evasion, max  
-	<Tous>X,Y</Tous>					= ? (Tied to aviation?)  
+	<Tous>X,Y</Tous>					= Air Power for 1 slot, for all slots (Total planes/4,Total planes)  
 	<Sokuh>X</Sokuh>					= ? (Tied to speed, 0=Slow, 1=Fast?)  
 	<Soku>X</Soku>						= Ship speed, 0=None (installation), 5=Slow, 10=Fast   
 	<Leng>x</Leng>						= Ship's range, 1=low (DD), 2=Medium(CL), 3=Long(BB)  
