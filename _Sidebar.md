@@ -2,8 +2,12 @@
 
 ### Database :  
 
+* [[Kanmusu Database|ID Kanmusu]]  
+* [[Equipment Database|ID Equip]]  
+* [[Equipement Class Database|Equip Class]]  
+
 ### Ressources :  
 
 * [[Mst_ship.xml|mst_ship.xml]]  
 * [[Mst_shipupgrade.xml|mst_shipupgrade.xml]]  
-* [[Kanmusu Database|ID Kanmusu]]  
+* [[Mst_equip_ship.xml|mst_equip_ship.xml]]  
