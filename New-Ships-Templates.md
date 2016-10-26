@@ -4,6 +4,7 @@
 
 [Hatsuzuki](#hatsuzuki)  
 [Asashio](#asashio)  
+[Warspite](#warspite)  
 
 ---
 
@@ -92,8 +93,8 @@
   
 ---
   
-#### Asashio 
-**(~20% done)* *   
+#### Asashio  
+**(~20% done)**   
   
 *mst_ship.xml*  
   
@@ -213,3 +214,142 @@
     		<Event_limited>0</Event_limited>
     		<Btp>1</Btp>
     	</mst_ship>
+  
+---
+  
+#### Warspite  
+**(~33% done)**  
+  
+*mst_ship_class.xml*  
+  
+    <mst_ship_class>
+    	<Id>65</Id>
+    	<Name>Queen Elizabeth-class</Name>
+    </mst_ship_class>  
+  
+*mst_ship.xml*  
+  
+    	<mst_ship>
+    		<Id>ψψψ</Id>
+    		<Sortno>ψψψ</Sortno>
+    		<Bookno>ψψψ</Bookno>
+    		<Name>Warspite</Name>
+    		<Yomi>ウォースパイト</Yomi>
+    		<Stype>8</Stype>
+    		<Ctype>65</Ctype>
+    		<Cnum>2</Cnum>
+    		<Backs>7</Backs>
+    		<Taik>72,82</Taik>
+    		<Souk>72,91</Souk>
+    		<Kaih>26,54</Kaih>
+    		<Tous>3,12</Tous>
+    		<Sokuh>0</Sokuh>
+    		<Soku>5</Soku>
+    		<Leng>3</Leng>
+    		<Houg>72,92</Houg>
+    		<Raig>0,0</Raig>
+    		<Tyku>33,88</Tyku>
+    		<Tais>0,0</Tais>
+    		<Saku>14,48</Saku>
+    		<Luck>55,89</Luck>
+    		<Slot_num>4</Slot_num>
+    		<Maxeq>3,3,3,3,0</Maxeq>
+    		<Defeq>114,-1,-1,-1,-1</Defeq> #Replace 114 with φφφ if adding new equip
+    		<After>75,1200,1100,ωωω</After>
+    		<Buildtime>480</Buildtime>
+    		<Broken>8,18,36,4</Broken>
+    		<Powup>4,0,2,4</Powup>
+    		<Use_fuel>18</Use_fuel>
+    		<Use_bull>22</Use_bull>
+    		<Fuel_max>90</Fuel_max>
+    		<Bull_max>110</Bull_max>
+    		<Raim>0,0</Raim>
+    		<Append_ship_id>0</Append_ship_id>
+    		<Event_limited>0</Event_limited>
+    		<Btp>1</Btp>
+    	</mst_ship>
+    	<mst_ship>
+    		<Id>ωωω</Id>
+    		<Sortno>ωωω</Sortno>
+    		<Bookno>ωωω</Bookno>
+    		<Name>Warspite Kai</Name>
+    		<Yomi>ウォースパイト</Yomi>
+    		<Stype>8</Stype>
+    		<Ctype>65</Ctype>
+    		<Cnum>2</Cnum>
+    		<Backs>7</Backs>
+    		<Taik>82,92</Taik>
+    		<Souk>78,93</Souk>
+    		<Kaih>28,66</Kaih>
+    		<Tous>3,12</Tous>
+    		<Sokuh>0</Sokuh>
+    		<Soku>5</Soku>
+    		<Leng>3</Leng>
+    		<Houg>86,106</Houg>
+    		<Raig>0,0</Raig>
+    		<Tyku>48,98</Tyku>
+    		<Tais>0,0</Tais>
+    		<Saku>20,58</Saku>
+    		<Luck>70,109</Luck>
+    		<Slot_num>4</Slot_num>
+    		<Maxeq>3,3,3,3,0</Maxeq>
+    		<Defeq>114,131,-1,-1,-1</Defeq> #Replace 114 with φφφ and 131 with χχχ if adding new equip
+    		<Buildtime>480</Buildtime>
+    		<Broken>8,18,36,4</Broken>
+    		<Powup>4,0,2,4</Powup>
+    		<Use_fuel>18</Use_fuel>
+    		<Use_bull>22</Use_bull>
+    		<Fuel_max>90</Fuel_max>
+    		<Bull_max>110</Bull_max>
+    		<Raim>0,0</Raim>
+    		<Append_ship_id>0</Append_ship_id>
+    		<Event_limited>0</Event_limited>
+    		<Btp>1</Btp>
+    	</mst_ship>
+  
+*mst_slotitem.xml*  
+  
+    <mst_slotitem>
+    	<Id>φφφ</Id>
+    	<Sortno>φφφ</Sortno>
+    	<Name>38.1cm Mk.I Twin Gun Mount</Name>
+    	<Types>1,1,3,3</Types>
+    	<Taik>0</Taik>
+    	<Souk>0</Souk>
+    	<Houg>18</Houg>
+    	<Raig>0</Raig>
+    	<Baku>0</Baku>
+    	<Tyku>1</Tyku>
+    	<Tais>0</Tais>
+    	<Houm>1</Houm>
+    	<Raim>0</Raim>
+    	<Houk>0</Houk>
+    	<Saku>0</Saku>
+    	<Leng>3</Leng>
+    	<Default_exp>0</Default_exp>
+    	<Exp_rate>0</Exp_rate>
+    	<Rare>3</Rare>
+    	<Brokens>0,11,18,0</Brokens>
+    </mst_slotitem>
+    <mst_slotitem>
+    	<Id>χχχ</Id>
+    	<Sortno>χχχ</Sortno>
+    	<Name>QF 2-pounder Octuple Pom-pom Gun Mount</Name>
+    	<Types>4,6,21,15</Types>
+    	<Taik>0</Taik>
+    	<Souk>0</Souk>
+    	<Houg>1</Houg>
+    	<Raig>0</Raig>
+    	<Baku>0</Baku>
+    	<Tyku>10</Tyku>
+    	<Tais>0</Tais>
+    	<Houm>0</Houm>
+    	<Raim>0</Raim>
+    	<Houk>0</Houk>
+    	<Saku>0</Saku>
+    	<Leng>0</Leng>
+    	<Default_exp>0</Default_exp>
+    	<Exp_rate>0</Exp_rate>
+    	<Rare>3</Rare>
+    	<Brokens>0,6,1,2</Brokens>
+    </mst_slotitem>
